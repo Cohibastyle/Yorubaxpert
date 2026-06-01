@@ -1,0 +1,16 @@
+id: level-06
+name: "Level 06"
+status: draft
+focus: "Health and Emergencies"
+targetWords: 50
+targetPhrases: 20
+checkpointPassScore: 0.7
+lessons:
+  - id: level-06-intro
+    type: introduce
+  - id: level-06-practice
+    type: practice
+  - id: level-06-checkpoint
+    type: checkpoint
+  - id: level-06-review
+    type: review

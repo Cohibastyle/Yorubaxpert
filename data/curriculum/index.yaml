@@ -1,0 +1,67 @@
+version: 1
+language:
+  code: yo
+  name: Yoruba
+locale: yo-NG
+defaultTimezone: Africa/Lagos
+levels:
+  - id: level-01
+    order: 1
+    status: published
+    levelFile: levels/level-01.yaml
+    wordsFile: words/level-01.words.csv
+    phrasesFile: phrases/level-01.phrases.csv
+  - id: level-02
+    order: 2
+    status: draft
+    levelFile: levels/level-02.yaml
+    wordsFile: words/level-02.words.csv
+    phrasesFile: phrases/level-02.phrases.csv
+  - id: level-03
+    order: 3
+    status: draft
+    levelFile: levels/level-03.yaml
+    wordsFile: words/level-03.words.csv
+    phrasesFile: phrases/level-03.phrases.csv
+  - id: level-04
+    order: 4
+    status: draft
+    levelFile: levels/level-04.yaml
+    wordsFile: words/level-04.words.csv
+    phrasesFile: phrases/level-04.phrases.csv
+  - id: level-05
+    order: 5
+    status: draft
+    levelFile: levels/level-05.yaml
+    wordsFile: words/level-05.words.csv
+    phrasesFile: phrases/level-05.phrases.csv
+  - id: level-06
+    order: 6
+    status: draft
+    levelFile: levels/level-06.yaml
+    wordsFile: words/level-06.words.csv
+    phrasesFile: phrases/level-06.phrases.csv
+  - id: level-07
+    order: 7
+    status: draft
+    levelFile: levels/level-07.yaml
+    wordsFile: words/level-07.words.csv
+    phrasesFile: phrases/level-07.phrases.csv
+  - id: level-08
+    order: 8
+    status: draft
+    levelFile: levels/level-08.yaml
+    wordsFile: words/level-08.words.csv
+    phrasesFile: phrases/level-08.phrases.csv
+  - id: level-09
+    order: 9
+    status: draft
+    levelFile: levels/level-09.yaml
+    wordsFile: words/level-09.words.csv
+    phrasesFile: phrases/level-09.phrases.csv
+  - id: level-10
+    order: 10
+    status: draft
+    levelFile: levels/level-10.yaml
+    wordsFile: words/level-10.words.csv
+    phrasesFile: phrases/level-10.phrases.csv

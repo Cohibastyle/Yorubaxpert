@@ -1,0 +1,16 @@
+id: level-07
+name: "Level 07"
+status: draft
+focus: "Travel and Hospitality"
+targetWords: 50
+targetPhrases: 20
+checkpointPassScore: 0.7
+lessons:
+  - id: level-07-intro
+    type: introduce
+  - id: level-07-practice
+    type: practice
+  - id: level-07-checkpoint
+    type: checkpoint
+  - id: level-07-review
+    type: review

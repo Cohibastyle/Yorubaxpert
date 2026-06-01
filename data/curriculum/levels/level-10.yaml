@@ -1,0 +1,16 @@
+id: level-10
+name: "Level 10"
+status: draft
+focus: "Planning and Problem Solving"
+targetWords: 50
+targetPhrases: 20
+checkpointPassScore: 0.7
+lessons:
+  - id: level-10-intro
+    type: introduce
+  - id: level-10-practice
+    type: practice
+  - id: level-10-checkpoint
+    type: checkpoint
+  - id: level-10-review
+    type: review

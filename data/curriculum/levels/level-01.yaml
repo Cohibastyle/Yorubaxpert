@@ -1,0 +1,16 @@
+id: level-01
+name: "Level 01"
+status: published
+focus: "Survival Starter"
+targetWords: 50
+targetPhrases: 20
+checkpointPassScore: 0.7
+lessons:
+  - id: level-01-intro
+    type: introduce
+  - id: level-01-practice
+    type: practice
+  - id: level-01-checkpoint
+    type: checkpoint
+  - id: level-01-review
+    type: review

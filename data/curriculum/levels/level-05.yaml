@@ -1,0 +1,16 @@
+id: level-05
+name: "Level 05"
+status: draft
+focus: "Shopping and Money"
+targetWords: 50
+targetPhrases: 20
+checkpointPassScore: 0.7
+lessons:
+  - id: level-05-intro
+    type: introduce
+  - id: level-05-practice
+    type: practice
+  - id: level-05-checkpoint
+    type: checkpoint
+  - id: level-05-review
+    type: review

@@ -1,0 +1,16 @@
+id: level-04
+name: "Level 04"
+status: draft
+focus: "Work and Daily Routine"
+targetWords: 50
+targetPhrases: 20
+checkpointPassScore: 0.7
+lessons:
+  - id: level-04-intro
+    type: introduce
+  - id: level-04-practice
+    type: practice
+  - id: level-04-checkpoint
+    type: checkpoint
+  - id: level-04-review
+    type: review
